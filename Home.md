@@ -1,1 +1,1 @@
-Welcome to the loreplotter wiki!
+# Documentation
